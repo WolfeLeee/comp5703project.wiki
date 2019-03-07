@@ -1,3 +1,13 @@
-# Welcome to the comp5703project wiki!
+ [[Home]] | [GoBottom](#footer)
 
-This is home page to direct to each page. (testing)
+---
+
+# COMP5703 Kinder Food Finder Project wiki
+
+### Works done in each week
+
+- [Week1](./Week1.md)
+
+---
+
+ [[Home]] | [GoTop](#header)
