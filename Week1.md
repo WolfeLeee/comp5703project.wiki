@@ -1,4 +1,4 @@
- [[Home]] | [[The Team]] | [GoBottom](#footer)
+ [[Home]] | [GoBottom](#footer)
 
 ---
 
@@ -6,4 +6,4 @@
 
 ---
 
- [[Home]] | [[The Team]] | [GoTop](#header)
+ [[Home]] | [GoTop](#header)

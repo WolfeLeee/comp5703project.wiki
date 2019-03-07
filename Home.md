@@ -6,7 +6,7 @@
 
 ### Works done in each week
 
-- [Week1](./Week1.md)
+- [[Week1]]
 
 ---
 
