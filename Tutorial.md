@@ -9,7 +9,7 @@
 
 ### Steps after installing Git
 1. Find a folder you wanna clone Github repository in.
-2. Open your terminal and type the command "cd XXX" which the XXX is the path of your folder.
+2. Open your terminal and type the command `cd XXX` which the XXX is the path of your folder.
 3. When you are in the folder you chose at the beginning, type the command "git clone https://github.com/WolfeLeee/comp5703project.git".
 4. Now you will see there should be a folder called "comp5703project".
 5. Using the command "cd comp5703project" to get inside the folder in your terminal.
