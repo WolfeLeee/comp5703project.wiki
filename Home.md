@@ -4,6 +4,12 @@
 
 # COMP5703 Kinder Food Finder Project wiki
 
+### Team members
+- Tung-Ching(Wolfe) Lee 312004761
+- Thien Long Ly(Jordan) 480450344
+- Mingyi Gao(Penny) 480087645
+- He Feng(Stacey) 460413541
+
 ### Tutorial to use Git
 - [[Tutorial]]
 
@@ -11,6 +17,11 @@
 - [[Week1]]
 - [[Week2]]
 - [[Week3]]
+
+### Useful resources
+- [Markdown syntax](https://gist.github.com/MinhasKamal/7fdebb7c424d23149140)
+- [Learning GitHub](https://www.youtube.com/watch?v=0fKg7e37bQE)
+- [Learning Android](https://www.udemy.com/master-android-7-nougat-java-app-development-step-by-step/learn/v4/content)
 
 ---
 
