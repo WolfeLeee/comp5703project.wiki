@@ -12,7 +12,7 @@
 #### In this meeting, our group discuss some questions about Kinder Food Finder project with Amelia. The issues that we talk about as follow:
 
 #### 1. what is the previous group have done in this project?
-##### We should check on information and data with Omit, including data and documents will be given on slack.
+We should check on information and data with Omit, including data and documents will be given on slack.
 
 #### 2. What is the budget of the project?
 ##### We will send an email about the project estimation to Amelia.
