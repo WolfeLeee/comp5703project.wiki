@@ -9,14 +9,11 @@
 ### Time: 10am-12am
 
 
-##### In this meeting, our group discuss some questions about Kinder Food Finder project with Amelia. The issues that we talk about as follow:
+#### In this meeting, our group discuss some questions about Kinder Food Finder project with Amelia. The issues that we talk about as follow:
 
-1. what is the previous group have done in this project?
-1. We should check on information and data with Omit, including data and documents will be given on slack.
+#### 1. what is the previous group have done in this project?
 
-2. What is the budget of the project?
-2. We will send an email about the project estimation to Amelia.
-  1. w
+
 
 
 
