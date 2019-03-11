@@ -18,35 +18,27 @@ We should check on information and data with Omit, including data and documents 
 We will send an email about the project estimation to Amelia.
 
 3. Android Application Function    
-In app development, We can provide any recommendations for user-friendly.
-
+In app development, We can provide any recommendations for user-friendly.    
  1. Sort Function     
-The app can sort by brand or product. We can give some suggestion for user-friendly.
-
+The app can sort by brand or product. We can give some suggestion for user-friendly.   
  2. Click on a brand    
-The app should display a logo and easy document in the background.
-
+The app should display a logo and easy document in the background.    
  3. Search Screen      
-we recommend adding report button in the search screen.
-
+we recommend adding report button in the search screen.    
  4. Database      
 We will talk about products feasible.      
 Users can search by brand or product.      
-Three spreadsheets about products including egg, pork and poultry are provided.
-
+Three spreadsheets about products including egg, pork and poultry are provided.     
  5. Do the users require to connect the internet whenever they search for a product?      
-We will give out suggestions on network connection.
-
+We will give out suggestions on network connection.   
  6. Can we use free resource images?     
-Amelia will send relevant pictures to us. 
-
+Amelia will send relevant pictures to us.     
  7. User Interface      
 Keep the app clean and simple.     
 An interface of the app can follow on "good on you" application.      
-Don't use cartoon images.
-
+Don't use cartoon images.    
  8. Data Collection    
-We should collect data including gender and age in the signup page.
+We should collect data including gender and age in the signup page.   
 
 4. Key Function on Website     
 The website should be similar to the Android app. It needs to have essential functions including searching product, searching store, report, rating and learn more.
