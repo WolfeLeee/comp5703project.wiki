@@ -3,6 +3,7 @@
 ---
 
 # Week 2
+### What we have done
 - Receive the result of which project we gonna do and who we gonna work with (4 people in this group and the project is Kinder Food Finder).
 - Attend tutorial to meet up with tutor and the other teammates, and discuss about our project and the course including how to achieve the course.
 - After tutorial, we found another place to introduce each other and discuss how to contact our client.
@@ -11,9 +12,6 @@
 - **Stacey** created an online google documents to record all the questions that we gonna ask our client and everyone can edit it.
 - **Wolfe** created GitHub repo and make sure everyone can clone it and push and pull stuffs.
 - **Penny** is gonna design a prototype of app to use it when we meet up with our client on Monday to show how we might do in the project.
-
-# Client Meeting Documentation
-- [[ClientMeeting1]]
 
 ---
 

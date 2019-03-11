@@ -3,6 +3,22 @@
 ---
 
 # Week 3
+### What we have done
+- Meeting up with our client on Monday 10am by Slack talking because she is now in Melbourne, she can't come at this moment. During the meeting, our team had asked her the questions about the requirements based on the project document.
+- One of our teammates - **Penny** couldn't come to the meeting because her class suddenly moved to 10am but we will do the documentation of meeting for her to see later.
+- **Stacey** has recorded the meeting conversation by typing them on Word, she is gonna re-write and organise them and upload it below (the link to another page). This helps us check the result of the conversation with our client. Also, **Penny** can have a look of what we discussed with client.
+- **Jordan** will send a complete version of this documentation to our client and she can review the questions and solutions again.
+- **Jordan** will contact our tutor to discuss about WIP (work in progress) and the issue of another team which have also selected this project.
+- **Wolfe** will check the database (we decided to use Firebase as we used it before) and see how big the size is gonna be because the Firebase will need to charge when we create more than one database. We have discussed about the budget of this project with our client. She needs us to give her estimates, then she can decide.
+- **Penny** is gonna design the UI for the website as our client did not give us specific requirements, she only wants us to build up a simple and clean look of website for her.
+
+### Client Meeting Documentation
+- [[ClientMeeting1]]
+
+### Progress Report
+- There is a template on Canvas.
+- We have to show our report to tutor on Wednesday.
+- We have to submit it on Friday.
 
 ---
 

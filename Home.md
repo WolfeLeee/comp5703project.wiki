@@ -4,6 +4,10 @@
 
 # COMP5703 Kinder Food Finder Project wiki
 
+### Our client
+- Amelia Cornish
+- [More Info](http://sydney.edu.au/environment-institute/news/meet-phd-student-amelia-cornish/)
+
 ### Team members
 - Tung-Ching(Wolfe) Lee 312004761
 - Thien Long Ly(Jordan) 480450344
