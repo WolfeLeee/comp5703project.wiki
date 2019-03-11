@@ -12,6 +12,8 @@
 - **Wolfe** created GitHub repo and make sure everyone can clone it and push and pull stuffs.
 - **Penny** is gonna design a prototype of app to use it when we meet up with our client on Monday to show how we might do in the project.
 
+# Client Meeting Documentation
+- [[ClientMeeting1]]
 
 ---
 
