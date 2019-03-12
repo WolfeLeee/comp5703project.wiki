@@ -10,8 +10,8 @@
 - **Jordan** will send a complete version of this documentation to our client and she can review the questions and solutions again.
 - **Jordan** will contact our tutor to discuss about WIP (work in progress) and the issue of another team which have also selected this project.
 - **Wolfe** will check the database (we decided to use Firebase as we used it before) and see how big the size is gonna be because the Firebase will need to charge when we create more than one database. We have discussed about the budget of this project with our client. She needs us to give her estimates, then she can decide.
-- **Wolfe** has successfully transferred the excel data given from our client to JSON file and import them into Firebase.
 - **Penny** is gonna design the UI for the website as our client did not give us specific requirements, she only wants us to build up a simple and clean look of website for her.
+- **Wolfe** has successfully transferred the excel data given from our client to JSON file and import them into Firebase.
 
 ### Client Meeting Documentation
 - [[ClientMeeting1]]
