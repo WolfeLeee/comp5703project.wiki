@@ -9,10 +9,10 @@
 - [More Info](http://sydney.edu.au/environment-institute/news/meet-phd-student-amelia-cornish/)
 
 ### Team members
-- Tung-Ching(Wolfe) Lee 312004761
-- Thien Long Ly(Jordan) 480450344
-- Mingyi Gao(Penny) 480087645
-- He Feng(Stacey) 460413541
+- Tung-Ching Lee (Wolfe)  312004761
+- Thien Long Ly  (Jordan) 480450344
+- Mingyi Gao     (Penny)  480087645
+- He Feng        (Stacey) 460413541
 
 ### Tutorial to use Git
 - [[Tutorial]]
