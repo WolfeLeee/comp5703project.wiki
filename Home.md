@@ -8,6 +8,9 @@
 - Amelia Cornish
 - [More Info](http://sydney.edu.au/environment-institute/news/meet-phd-student-amelia-cornish/)
 
+### Our project email
+- kinder.foodfinder@gmail.com
+
 ### Team members
 - Tung-Ching Lee (Wolfe)  312004761
 - Thien Long Ly  (Jordan) 480450344
