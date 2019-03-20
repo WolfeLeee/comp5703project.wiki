@@ -13,13 +13,17 @@
 - **Penny** is gonna design the UI for the website as our client did not give us specific requirements, she only wants us to build up a simple and clean look of website for her.
 - **Wolfe** has successfully transferred the excel data given from our client to JSON file and import them into Firebase.
 
+##### After tutorial
+- The database's server has been changed to another one provided from Jim. Our team has to wait for our client to fill the form that request the server usage from the university. However, this server is free to use and we consider the future for application we gonna make that it is good option for us.
+
+
 ### Client Meeting Documentation
 - [[ClientMeeting1]]
 
 ### Progress Report
 - There is a template on Canvas.
 - We have to show our report to tutor on Wednesday.
-- We have to submit it on Friday.
+- We have to submit it on Friday before midnight.
 
 ---
 
