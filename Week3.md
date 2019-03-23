@@ -15,10 +15,14 @@
 
 ##### After tutorial
 - The database's server has been changed to another one provided from Jim. Our team has to wait for our client to fill the form that request the server usage from the university. However, this server is free to use and we consider the future for application we gonna make that it is good option for us.
+- **Jordan** organised the questions and UI design which our team has made up so far into a document and sent this to our client.
 
-
-### Client Meeting Documentation
-- [[ClientMeeting1]]
+###### Result of contacting with our client again
+The main comments our client has are:
+- Can we combine Locate/ Report? I really like the "+" feature and the map and think combining them would work, but keen to have your comment
+- Gender add "Prefer not to disclose"
+- Make "birthday" not compulsory with a "Prefer not to disclose" option
+- Regarding your question about the multiple accreditations, apart from Hazeldenes do the others all have the same rating? If so, can they display multiple accreditations but the one rating? Hazeldenes is an exception and for this only report RSPCA. 
 
 ### Progress Report
 - There is a template on Canvas.
