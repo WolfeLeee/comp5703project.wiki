@@ -16,6 +16,11 @@
 6. In this folder, we gonna write code here, I may create a folder called "source" later depending on our progress afterwards.
 7. When you wanna use the command `git push`, you will need to contact the owner - **Wolfe** to receive the permission. Then you can push to remote repository.
 
+### Steps to delete the local repository after you clone
+1. Open your terminal and go to the folder you have cloned in by the command `cd XXX`.
+2. Type the command `rm -rf .git`.
+3. Now the local repository has been removed.
+
 ### Important command in Git
 1. The command `git pull` to pull down the latest version online to your local repository.
 2. The command `git add FILE_NAME` to update the file you have modified or newly added.
