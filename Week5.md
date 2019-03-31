@@ -13,12 +13,19 @@
 - **Wolfe** modified the view in the function of searching because there are some bug on search view.
 
 ##### After tutorial
+- The program language for the server is going to be Node.JS with MongoDB or JAVA.
+- In this project, tutor made sure that we were focus on the server and Android application.
+- Our team has finished the proposal report on time.
+- **Node.JS with MongoDB** has been chosen to program on the server side.
 
-
-### Progress Report
+### Progress Report with Summary
 - There is a template on Canvas.
 - The report in this week requires two more sections.
 - We have to show our report to tutor on Wednesday.
+- We have to submit it on Friday before midnight.
+
+### Proposal Report (Group Report)
+- There is a template on Canvas.
 - We have to submit it on Friday before midnight.
 
 ---

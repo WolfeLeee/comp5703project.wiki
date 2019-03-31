@@ -26,6 +26,7 @@
 - [[Week3]]
 - [[Week4]]
 - [[Week5]]
+- [[Week6]]
 - Updating......
 
 ### Useful resources
