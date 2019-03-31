@@ -11,7 +11,6 @@
 
 ### Progress Report
 - There is a template on Canvas.
-- The report in this week requires two more sections.
 - We have to show our report to tutor on Wednesday.
 - We have to submit it on Friday before midnight.
 
